@@ -1,0 +1,24 @@
+{
+  "name": "Balloon",
+  "group": "Digital",
+  "order": 108,
+  "font": "rounded",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#F3FCFE"
+    ],
+    "image": "balloon.jpg"
+  },
+  "light": {
+    "background": "#F3FCFE",
+    "text": "#0F2C38",
+    "secondary": "#0F2C3899",
+    "accent": "#17799A",
+    "code": "#17799A1F",
+    "mark": "#BDEAF3B3"
+  }
+}

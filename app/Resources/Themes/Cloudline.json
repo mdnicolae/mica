@@ -1,0 +1,23 @@
+{
+  "name": "Cloudline",
+  "order": 25,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#F7FAF9"
+    ],
+    "image": "cloudline.jpg"
+  },
+  "light": {
+    "background": "#F7FAF9",
+    "text": "#1F3436",
+    "secondary": "#1F343699",
+    "accent": "#C65A50",
+    "code": "#C65A501F",
+    "mark": "#FFD3CBB3"
+  }
+}

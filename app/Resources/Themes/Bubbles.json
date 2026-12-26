@@ -1,0 +1,24 @@
+{
+  "name": "Bubbles",
+  "group": "Digital",
+  "order": 109,
+  "font": "rounded",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#F4FCFF"
+    ],
+    "image": "bubbles.jpg"
+  },
+  "light": {
+    "background": "#F4FCFF",
+    "text": "#122C44",
+    "secondary": "#122C4499",
+    "accent": "#D23C7E",
+    "code": "#D23C7E1F",
+    "mark": "#FFCDE2B3"
+  }
+}

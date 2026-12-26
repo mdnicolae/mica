@@ -1,0 +1,28 @@
+{
+  "name": "Le Mans",
+  "order": 3,
+  "font": "mono",
+  "size": 15,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#7FC4F1"
+    ]
+  },
+  "separator": {
+    "style": "tape",
+    "color": "#7FC4F1",
+    "ink": "#101820",
+    "pattern": "numbers"
+  },
+  "light": {
+    "background": "#D6ECF5",
+    "text": "#16305C",
+    "secondary": "#16305C99",
+    "accent": "#1F5FBF",
+    "code": "#1F5FBF1A",
+    "mark": "#FFFFFFB3"
+  }
+}

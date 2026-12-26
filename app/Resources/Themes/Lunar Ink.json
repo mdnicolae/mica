@@ -1,0 +1,29 @@
+{
+  "name": "Lunar Ink",
+  "order": 10,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#851200"
+    ],
+    "image": "lunar-ink.jpg"
+  },
+  "separator": {
+    "style": "tape",
+    "color": "#FFFFFF",
+    "ink": "#0C0C0C",
+    "pattern": "leaves"
+  },
+  "light": {
+    "background": "#F4F0EC",
+    "text": "#141010",
+    "secondary": "#14101099",
+    "accent": "#8C1200",
+    "code": "#8C120012",
+    "mark": "#E9C9A899"
+  }
+}

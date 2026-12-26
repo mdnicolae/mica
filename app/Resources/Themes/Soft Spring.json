@@ -1,0 +1,29 @@
+{
+  "name": "Soft Spring",
+  "order": 11,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#7F8C4A"
+    ],
+    "image": "soft-spring.jpg"
+  },
+  "separator": {
+    "style": "tape",
+    "color": "#C4CDD6",
+    "ink": "#93A3A8",
+    "pattern": "leaves"
+  },
+  "light": {
+    "background": "#F0EBE0",
+    "text": "#45431F",
+    "secondary": "#45431F99",
+    "accent": "#6F7C2E",
+    "code": "#6F7C2E1A",
+    "mark": "#D9E3A3B3"
+  }
+}

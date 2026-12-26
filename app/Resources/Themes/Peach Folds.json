@@ -1,0 +1,24 @@
+{
+  "name": "Peach Folds",
+  "group": "Digital",
+  "order": 114,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FFF8F3"
+    ],
+    "image": "peach-folds.jpg"
+  },
+  "light": {
+    "background": "#FFF8F3",
+    "text": "#40261A",
+    "secondary": "#40261A99",
+    "accent": "#B85A35",
+    "code": "#B85A351F",
+    "mark": "#FFD8C2B3"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Halo",
+  "group": "Digital",
+  "order": 110,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#0A0A12"
+    ],
+    "image": "halo.jpg"
+  },
+  "dark": {
+    "background": "#0A0A12",
+    "text": "#EFEFF8",
+    "secondary": "#EFEFF899",
+    "accent": "#B9A2F0",
+    "code": "#B9A2F01F",
+    "mark": "#B9A2F04D"
+  }
+}

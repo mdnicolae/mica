@@ -1,0 +1,30 @@
+{
+  "name": "Fire Horse",
+  "order": 7,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#B80A06"
+    ],
+    "image": "fire-horse.jpg"
+  },
+  "separator": {
+    "style": "tape",
+    "color": "#B80A06",
+    "ink": "#F9CC93",
+    "pattern": "stripes"
+  },
+  "light": {
+    "background": "#F9CC93",
+    "text": "#4A0D08",
+    "secondary": "#4A0D0899",
+    "accent": "#B30E0A",
+    "code": "#B30E0A1A",
+    "mark": "#FFF3DCB3",
+    "title": "#3A0906"
+  }
+}

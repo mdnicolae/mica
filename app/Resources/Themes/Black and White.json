@@ -1,0 +1,23 @@
+{
+  "name": "Black & White",
+  "order": 4,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FFFFFF"
+    ],
+    "image": "black-and-white.jpg"
+  },
+  "light": {
+    "background": "#E4E4E4",
+    "text": "#2B2B2B",
+    "secondary": "#2B2B2B99",
+    "accent": "#4A4A4A",
+    "code": "#0000000F",
+    "mark": "#FFFFFFB3"
+  }
+}

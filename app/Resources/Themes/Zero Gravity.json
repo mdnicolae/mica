@@ -1,0 +1,24 @@
+{
+  "name": "Zero Gravity",
+  "group": "Digital",
+  "order": 102,
+  "font": "rounded",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#F7FAFF"
+    ],
+    "image": "zero-gravity.jpg"
+  },
+  "light": {
+    "background": "#F7FAFF",
+    "text": "#1B2540",
+    "secondary": "#1B254099",
+    "accent": "#3F6FD8",
+    "code": "#3F6FD81F",
+    "mark": "#CBDDFFB3"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Prosperity Bloom",
+  "order": 9,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#AC2D24"
+    ],
+    "image": "prosperity-bloom.jpg"
+  },
+  "separator": {
+    "style": "doodle",
+    "color": "#A85838"
+  },
+  "light": {
+    "background": "#FFF2D6",
+    "text": "#54221A",
+    "secondary": "#54221A99",
+    "accent": "#A82A20",
+    "code": "#A82A2014",
+    "mark": "#F2C75C80",
+    "title": "#A82A20"
+  }
+}

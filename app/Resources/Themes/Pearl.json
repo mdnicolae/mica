@@ -1,0 +1,24 @@
+{
+  "name": "Pearl",
+  "group": "Digital",
+  "order": 115,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FCFAFB"
+    ],
+    "image": "pearl.jpg"
+  },
+  "light": {
+    "background": "#FCFAFB",
+    "text": "#2E2830",
+    "secondary": "#2E283099",
+    "accent": "#8A5A86",
+    "code": "#8A5A861F",
+    "mark": "#EBD8E8B3"
+  }
+}

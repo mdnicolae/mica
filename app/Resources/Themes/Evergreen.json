@@ -1,0 +1,23 @@
+{
+  "name": "Evergreen",
+  "order": 26,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#F6FAF6"
+    ],
+    "image": "evergreen.jpg"
+  },
+  "light": {
+    "background": "#F6FAF6",
+    "text": "#15291E",
+    "secondary": "#15291E99",
+    "accent": "#2E7D55",
+    "code": "#2E7D551F",
+    "mark": "#C6E8D0B3"
+  }
+}

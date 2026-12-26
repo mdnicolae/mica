@@ -1,0 +1,24 @@
+{
+  "name": "Flow",
+  "group": "Digital",
+  "order": 100,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FBFAFF"
+    ],
+    "image": "flow.jpg"
+  },
+  "light": {
+    "background": "#FBFAFF",
+    "text": "#1E1738",
+    "secondary": "#1E173899",
+    "accent": "#6A3FE0",
+    "code": "#6A3FE01F",
+    "mark": "#D9CCFFB3"
+  }
+}

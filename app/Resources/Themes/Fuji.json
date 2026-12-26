@@ -1,0 +1,23 @@
+{
+  "name": "Fuji",
+  "order": 27,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#F8FBFF"
+    ],
+    "image": "fuji.jpg"
+  },
+  "light": {
+    "background": "#F8FBFF",
+    "text": "#12263A",
+    "secondary": "#12263A99",
+    "accent": "#C94A74",
+    "code": "#C94A741F",
+    "mark": "#FFD0DEB3"
+  }
+}

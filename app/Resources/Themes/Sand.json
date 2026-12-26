@@ -1,0 +1,27 @@
+{
+  "name": "Sand",
+  "order": 13,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#ECC48C"
+    ],
+    "image": "sand.jpg"
+  },
+  "separator": {
+    "style": "doodle",
+    "color": "#B8782F"
+  },
+  "light": {
+    "background": "#FBF3E6",
+    "text": "#3A2C1C",
+    "secondary": "#3A2C1C99",
+    "accent": "#B8782F",
+    "code": "#B8782F1A",
+    "mark": "#F3D49BB3"
+  }
+}

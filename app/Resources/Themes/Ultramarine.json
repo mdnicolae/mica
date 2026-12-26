@@ -1,0 +1,24 @@
+{
+  "name": "Ultramarine",
+  "group": "Digital",
+  "order": 111,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FAFAFF"
+    ],
+    "image": "ultramarine.jpg"
+  },
+  "light": {
+    "background": "#FAFAFF",
+    "text": "#1A1738",
+    "secondary": "#1A173899",
+    "accent": "#4A2FD0",
+    "code": "#4A2FD01F",
+    "mark": "#D5CEFFB3"
+  }
+}

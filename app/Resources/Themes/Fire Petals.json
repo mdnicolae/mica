@@ -1,0 +1,29 @@
+{
+  "name": "Fire Petals",
+  "order": 8,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FBF7EC"
+    ],
+    "image": "fire-petals.jpg"
+  },
+  "separator": {
+    "style": "tape",
+    "color": "#FFFFFF",
+    "ink": "#D5281E",
+    "pattern": "leaves"
+  },
+  "light": {
+    "background": "#E0DBD1",
+    "text": "#3F3520",
+    "secondary": "#3F352099",
+    "accent": "#C22A20",
+    "code": "#3F35201A",
+    "mark": "#FFFFFF99"
+  }
+}

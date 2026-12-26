@@ -1,0 +1,24 @@
+{
+  "name": "Sunset Waves",
+  "group": "Digital",
+  "order": 107,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FFF7F0"
+    ],
+    "image": "sunset-waves.jpg"
+  },
+  "light": {
+    "background": "#FFF7F0",
+    "text": "#3A1B17",
+    "secondary": "#3A1B1799",
+    "accent": "#CC4B26",
+    "code": "#CC4B261F",
+    "mark": "#FFD3B0B3"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Childhood",
+  "order": 6,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#1F7FDB"
+    ],
+    "image": "childhood.jpg"
+  },
+  "separator": {
+    "style": "tape",
+    "color": "#F4E9D2",
+    "ink": "#4A4744",
+    "pattern": "checks"
+  },
+  "light": {
+    "background": "#F8F5EF",
+    "text": "#2B2F45",
+    "secondary": "#2B2F4599",
+    "accent": "#3D5BD9",
+    "code": "#3D5BD914",
+    "mark": "#FFD84D99",
+    "title": "#3D5BD9"
+  }
+}

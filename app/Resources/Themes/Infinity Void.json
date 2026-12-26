@@ -1,0 +1,24 @@
+{
+  "name": "Infinity Void",
+  "order": 135,
+  "font": "mono",
+  "size": 15,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#2B1A5E"
+    ],
+    "image": "infinity-void.jpg"
+  },
+  "dark": {
+    "background": "#0D1110",
+    "text": "#F2F0F5",
+    "secondary": "#F2F0F599",
+    "accent": "#FF5C6E",
+    "code": "#FFFFFF14",
+    "mark": "#FF5C6E59"
+  },
+  "group": "Digital"
+}

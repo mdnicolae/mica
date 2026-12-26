@@ -1,0 +1,23 @@
+{
+  "name": "Fjord",
+  "order": 33,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 720,
+  "glass": 0.58,
+  "dark": {
+    "background": "#0E1C2B",
+    "text": "#DCE8F2",
+    "secondary": "#DCE8F28C",
+    "accent": "#6CC5F0",
+    "code": "#9CD3FF17",
+    "mark": "#F0B86C59",
+    "syntax": [
+      "#6CC5F0",
+      "#9BD6A3",
+      "#F0B86C",
+      "#B9A7F5"
+    ]
+  }
+}

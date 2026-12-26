@@ -1,0 +1,24 @@
+{
+  "name": "MDR",
+  "order": 2,
+  "font": "mono",
+  "size": 15,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#6E8866",
+      "#62805C"
+    ],
+    "angle": -90
+  },
+  "dark": {
+    "background": "#14375A",
+    "text": "#D3F4F6",
+    "secondary": "#D3F4F699",
+    "accent": "#7FE3EA",
+    "code": "#FFFFFF12",
+    "mark": "#7FE3EA4D"
+  }
+}

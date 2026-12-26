@@ -1,0 +1,23 @@
+{
+  "name": "Ember Dunes",
+  "order": 20,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FFF3EA"
+    ],
+    "image": "ember-dunes.jpg"
+  },
+  "light": {
+    "background": "#FFF3EA",
+    "text": "#3B1A12",
+    "secondary": "#3B1A1299",
+    "accent": "#C4502F",
+    "code": "#C4502F1F",
+    "mark": "#FFD0AEB3"
+  }
+}

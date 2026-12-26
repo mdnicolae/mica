@@ -1,0 +1,4 @@
+/build/
+/core/target/
+/local.sh
+.DS_Store

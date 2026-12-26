@@ -1,0 +1,17 @@
+{
+  "name": "Original",
+  "order": -1,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 720,
+  "glass": 0.34,
+  "light": {
+    "background": "#FFFFFF",
+    "text": "#17181A",
+    "secondary": "#17181A8C",
+    "accent": "#2F6BFF",
+    "code": "#1A2B4A12",
+    "mark": "#FFE45CB3"
+  }
+}

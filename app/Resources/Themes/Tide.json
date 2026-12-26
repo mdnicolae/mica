@@ -1,0 +1,23 @@
+{
+  "name": "Tide",
+  "order": 21,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#07181C"
+    ],
+    "image": "tide.jpg"
+  },
+  "dark": {
+    "background": "#07181C",
+    "text": "#E4F3F2",
+    "secondary": "#E4F3F299",
+    "accent": "#62CFC8",
+    "code": "#62CFC81F",
+    "mark": "#62CFC84D"
+  }
+}

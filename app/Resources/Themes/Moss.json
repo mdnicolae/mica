@@ -1,0 +1,24 @@
+{
+  "name": "Moss",
+  "order": 34,
+  "font": "system",
+  "headingFont": "serif",
+  "size": 16,
+  "lineHeight": 1.6,
+  "width": 690,
+  "glass": 0.66,
+  "dark": {
+    "background": "#16201A",
+    "text": "#E3EADF",
+    "secondary": "#E3EADF8C",
+    "accent": "#B7D36B",
+    "code": "#DDF0C914",
+    "mark": "#B7D36B4D",
+    "syntax": [
+      "#B7D36B",
+      "#E3B07A",
+      "#8FC7B5",
+      "#E8D889"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Paper",
+  "order": 32,
+  "font": "serif",
+  "size": 17,
+  "lineHeight": 1.6,
+  "width": 660,
+  "glass": 0.86,
+  "light": {
+    "background": "#F6F3EC",
+    "text": "#2B2622",
+    "secondary": "#2B262299",
+    "accent": "#B5402A",
+    "code": "#2B26220F",
+    "mark": "#F2C14E80",
+    "syntax": [
+      "#B5402A",
+      "#4F6F3A",
+      "#8A5A14",
+      "#33607A"
+    ]
+  }
+}

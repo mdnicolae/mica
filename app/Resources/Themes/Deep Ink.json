@@ -1,0 +1,23 @@
+{
+  "name": "Deep Ink",
+  "order": 22,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#061226"
+    ],
+    "image": "deep-ink.jpg"
+  },
+  "dark": {
+    "background": "#061226",
+    "text": "#E3EDFA",
+    "secondary": "#E3EDFA99",
+    "accent": "#62A8F2",
+    "code": "#62A8F21F",
+    "mark": "#62A8F24D"
+  }
+}

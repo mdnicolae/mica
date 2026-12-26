@@ -1,0 +1,24 @@
+{
+  "name": "Neon Blocks",
+  "group": "Digital",
+  "order": 103,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#100A20"
+    ],
+    "image": "neon-blocks.jpg"
+  },
+  "dark": {
+    "background": "#100A20",
+    "text": "#F1ECFF",
+    "secondary": "#F1ECFF99",
+    "accent": "#7FA8FF",
+    "code": "#7FA8FF1F",
+    "mark": "#C06BFF4D"
+  }
+}

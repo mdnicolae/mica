@@ -1,0 +1,24 @@
+{
+  "name": "Prism",
+  "group": "Digital",
+  "order": 121,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FFFDFB"
+    ],
+    "image": "prism.jpg"
+  },
+  "light": {
+    "background": "#FFFDFB",
+    "text": "#22242E",
+    "secondary": "#22242E99",
+    "accent": "#D9601A",
+    "code": "#D9601A1F",
+    "mark": "#FFE0B0B3"
+  }
+}

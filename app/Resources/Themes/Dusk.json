@@ -1,0 +1,23 @@
+{
+  "name": "Dusk",
+  "order": 35,
+  "font": "rounded",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.6,
+  "dark": {
+    "background": "#241526",
+    "text": "#F6E8EC",
+    "secondary": "#F6E8EC8C",
+    "accent": "#FF8E72",
+    "code": "#FFD9E214",
+    "mark": "#FF8E7259",
+    "syntax": [
+      "#FF8E72",
+      "#F2C879",
+      "#D7A4F2",
+      "#8FC9E8"
+    ]
+  }
+}

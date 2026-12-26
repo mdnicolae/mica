@@ -1,0 +1,24 @@
+{
+  "name": "Jade",
+  "group": "Digital",
+  "order": 119,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#0A1817"
+    ],
+    "image": "jade.jpg"
+  },
+  "dark": {
+    "background": "#0A1817",
+    "text": "#E6F1EE",
+    "secondary": "#E6F1EE99",
+    "accent": "#F0A071",
+    "code": "#F0A0711F",
+    "mark": "#F0A0714D"
+  }
+}

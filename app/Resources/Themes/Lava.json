@@ -1,0 +1,24 @@
+{
+  "name": "Lava",
+  "group": "Digital",
+  "order": 101,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#140807"
+    ],
+    "image": "lava.jpg"
+  },
+  "dark": {
+    "background": "#140807",
+    "text": "#FFEDE4",
+    "secondary": "#FFEDE499",
+    "accent": "#FF8A4C",
+    "code": "#FF8A4C1F",
+    "mark": "#FF8A4C4D"
+  }
+}

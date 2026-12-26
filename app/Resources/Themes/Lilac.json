@@ -1,0 +1,23 @@
+{
+  "name": "Lilac",
+  "order": 31,
+  "font": "rounded",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.62,
+  "light": {
+    "background": "#EFEBFF",
+    "text": "#231C3D",
+    "secondary": "#231C3D94",
+    "accent": "#6B4DE6",
+    "code": "#6B4DE614",
+    "mark": "#C8F25A99",
+    "syntax": [
+      "#6B4DE6",
+      "#3C7A2A",
+      "#B0487E",
+      "#2F6FB0"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Phosphor",
+  "order": 37,
+  "font": "mono",
+  "size": 14,
+  "lineHeight": 1.6,
+  "width": 760,
+  "glass": 0.8,
+  "dark": {
+    "background": "#0B0A07",
+    "text": "#F2C66D",
+    "secondary": "#F2C66D8A",
+    "accent": "#FFDF9E",
+    "code": "#F2C66D14",
+    "mark": "#F2C66D40",
+    "syntax": [
+      "#FFDF9E",
+      "#C9A24F",
+      "#FF9F5A",
+      "#E8D3A0"
+    ]
+  }
+}

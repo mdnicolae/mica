@@ -1,0 +1,30 @@
+{
+  "byName": false,
+  "layout": 0,
+  "notes": {
+    "NOTES/Journal.md": {
+      "color": 3,
+      "star": true
+    },
+    "NOTES/Reading.md": {
+      "color": 1
+    },
+    "NOTES/Recipes/Ramen.md": {
+      "color": 2
+    },
+    "NOTES/Travel/Japan.md": {
+      "color": 0,
+      "star": true
+    },
+    "NOTES/Travel/Packing.md": {
+      "color": 5
+    },
+    "NOTES/Work/Roadmap.md": {
+      "color": 4
+    }
+  },
+  "remoteImages": false,
+  "roots": [],
+  "theme": "Daylight",
+  "zoom": 0
+}

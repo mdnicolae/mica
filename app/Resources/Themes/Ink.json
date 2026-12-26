@@ -1,0 +1,23 @@
+{
+  "name": "Ink",
+  "order": 36,
+  "font": "system",
+  "size": 17,
+  "lineHeight": 1.6,
+  "width": 700,
+  "glass": 1.0,
+  "dark": {
+    "background": "#000000",
+    "text": "#FFFFFF",
+    "secondary": "#FFFFFF99",
+    "accent": "#FFFFFF",
+    "code": "#FFFFFF1A",
+    "mark": "#FFFFFF40",
+    "syntax": [
+      "#FF7AB2",
+      "#A5E075",
+      "#FFB454",
+      "#7CC7FF"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Donut Farm",
+  "group": "Digital",
+  "order": 104,
+  "font": "rounded",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#F6FBFF"
+    ],
+    "image": "donut-farm.jpg"
+  },
+  "light": {
+    "background": "#F6FBFF",
+    "text": "#17324A",
+    "secondary": "#17324A99",
+    "accent": "#2F7F3E",
+    "code": "#2F7F3E1F",
+    "mark": "#CDEBC4B3"
+  }
+}

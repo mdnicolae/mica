@@ -1,0 +1,23 @@
+{
+  "name": "Blue Ridge",
+  "order": 19,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#F5F9FF"
+    ],
+    "image": "blue-ridge.jpg"
+  },
+  "light": {
+    "background": "#F5F9FF",
+    "text": "#14263F",
+    "secondary": "#14263F99",
+    "accent": "#2F63B8",
+    "code": "#2F63B81F",
+    "mark": "#BFD8FFB3"
+  }
+}

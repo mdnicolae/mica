@@ -1,0 +1,23 @@
+{
+  "name": "Galaxy",
+  "order": 23,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#0F0D16"
+    ],
+    "image": "galaxy.jpg"
+  },
+  "dark": {
+    "background": "#0F0D16",
+    "text": "#ECE8F2",
+    "secondary": "#ECE8F299",
+    "accent": "#DBA0CA",
+    "code": "#DBA0CA1F",
+    "mark": "#DBA0CA4D"
+  }
+}

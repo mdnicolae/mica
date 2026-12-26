@@ -1,0 +1,24 @@
+{
+  "name": "Slinky",
+  "group": "Digital",
+  "order": 118,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#17142C"
+    ],
+    "image": "slinky.jpg"
+  },
+  "dark": {
+    "background": "#17142C",
+    "text": "#ECEBFA",
+    "secondary": "#ECEBFA99",
+    "accent": "#6FA8F5",
+    "code": "#6FA8F51F",
+    "mark": "#6FA8F54D"
+  }
+}

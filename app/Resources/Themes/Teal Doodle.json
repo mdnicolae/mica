@@ -1,0 +1,27 @@
+{
+  "name": "Teal Doodle",
+  "order": 14,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.7,
+  "separator": {
+    "style": "doodle",
+    "color": "#0F4F4B"
+  },
+  "light": {
+    "background": "#F1EDE0",
+    "text": "#0F4F4B",
+    "secondary": "#0F4F4B99",
+    "accent": "#0F6E68",
+    "code": "#0F6E6814",
+    "mark": "#BFE8D9B3"
+  },
+  "backdrop": {
+    "colors": [
+      "#F1EDE0"
+    ],
+    "image": "teal-doodle.jpg"
+  }
+}

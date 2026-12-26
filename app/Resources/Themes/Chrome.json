@@ -1,0 +1,24 @@
+{
+  "name": "Chrome",
+  "order": 131,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#0C0C0E"
+    ],
+    "image": "chrome.jpg"
+  },
+  "dark": {
+    "background": "#0C0C0E",
+    "text": "#F2F2F4",
+    "secondary": "#F2F2F499",
+    "accent": "#C5CAD6",
+    "code": "#C5CAD61F",
+    "mark": "#FFFFFF38"
+  },
+  "group": "Digital"
+}

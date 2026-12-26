@@ -1,0 +1,24 @@
+{
+  "name": "Tiny Park",
+  "group": "Digital",
+  "order": 117,
+  "font": "rounded",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FAF8FF"
+    ],
+    "image": "tiny-park.jpg"
+  },
+  "light": {
+    "background": "#FAF8FF",
+    "text": "#241A48",
+    "secondary": "#241A4899",
+    "accent": "#5B35D5",
+    "code": "#5B35D51F",
+    "mark": "#DDF0AAB3"
+  }
+}

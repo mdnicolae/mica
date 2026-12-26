@@ -1,0 +1,23 @@
+{
+  "name": "Atrium",
+  "order": 29,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FFFFFF"
+    ],
+    "image": "atrium.jpg"
+  },
+  "light": {
+    "background": "#FFFFFF",
+    "text": "#1B1C1E",
+    "secondary": "#1B1C1E99",
+    "accent": "#55606E",
+    "code": "#55606E1F",
+    "mark": "#DDE3EAB3"
+  }
+}

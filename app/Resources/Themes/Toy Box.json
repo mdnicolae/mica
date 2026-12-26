@@ -1,0 +1,24 @@
+{
+  "name": "Toy Box",
+  "group": "Digital",
+  "order": 105,
+  "font": "rounded",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FFFDF7"
+    ],
+    "image": "toy-box.jpg"
+  },
+  "light": {
+    "background": "#FFFDF7",
+    "text": "#33291F",
+    "secondary": "#33291F99",
+    "accent": "#C9641F",
+    "code": "#C9641F1F",
+    "mark": "#FFDDB5B3"
+  }
+}

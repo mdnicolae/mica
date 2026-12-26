@@ -1,0 +1,24 @@
+{
+  "name": "Ultraviolet",
+  "order": 132,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#120A2A"
+    ],
+    "image": "ultraviolet.jpg"
+  },
+  "dark": {
+    "background": "#120A2A",
+    "text": "#F0EAFF",
+    "secondary": "#F0EAFF99",
+    "accent": "#B99DFF",
+    "code": "#B99DFF1F",
+    "mark": "#B99DFF4D"
+  },
+  "group": "Digital"
+}

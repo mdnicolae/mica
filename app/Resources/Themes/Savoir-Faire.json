@@ -1,0 +1,31 @@
+{
+  "name": "Savoir-Faire",
+  "order": 1,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#F6EFE6",
+      "#EFE6DA"
+    ],
+    "angle": -90
+  },
+  "separator": {
+    "style": "tape",
+    "color": "#D9CDBB",
+    "ink": "#5B5148",
+    "pattern": "leaves"
+  },
+  "light": {
+    "background": "#FFFCF5",
+    "text": "#3B2A1E",
+    "secondary": "#3B2A1E99",
+    "accent": "#D9702B",
+    "code": "#D9702B14",
+    "mark": "#F7D9A880",
+    "title": "#D9702B"
+  }
+}

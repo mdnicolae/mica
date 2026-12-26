@@ -1,0 +1,24 @@
+{
+  "name": "Red Ridge",
+  "group": "Digital",
+  "order": 113,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#06201C"
+    ],
+    "image": "red-ridge.jpg"
+  },
+  "dark": {
+    "background": "#06201C",
+    "text": "#F4EDE6",
+    "secondary": "#F4EDE699",
+    "accent": "#FF6B52",
+    "code": "#FF6B521F",
+    "mark": "#FF6B524D"
+  }
+}

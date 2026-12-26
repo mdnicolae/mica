@@ -1,0 +1,24 @@
+{
+  "name": "Glow",
+  "order": 134,
+  "font": "mono",
+  "size": 15,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#050507"
+    ],
+    "image": "glow.jpg"
+  },
+  "dark": {
+    "background": "#050505",
+    "text": "#FFFFFF",
+    "secondary": "#FFFFFF99",
+    "accent": "#6FB2FF",
+    "code": "#FFFFFF14",
+    "mark": "#6FB2FF59"
+  },
+  "group": "Digital"
+}

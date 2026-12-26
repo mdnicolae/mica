@@ -1,0 +1,24 @@
+{
+  "name": "Holo",
+  "order": 130,
+  "font": "rounded",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FBF9FF"
+    ],
+    "image": "holo.jpg"
+  },
+  "light": {
+    "background": "#FBF9FF",
+    "text": "#2A2540",
+    "secondary": "#2A254099",
+    "accent": "#7355D8",
+    "code": "#7355D81F",
+    "mark": "#DCD0FFB3"
+  },
+  "group": "Digital"
+}

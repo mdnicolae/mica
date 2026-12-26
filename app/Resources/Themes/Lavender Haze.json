@@ -1,0 +1,24 @@
+{
+  "name": "Lavender Haze",
+  "group": "Digital",
+  "order": 120,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FAF9FF"
+    ],
+    "image": "lavender-haze.jpg"
+  },
+  "light": {
+    "background": "#FAF9FF",
+    "text": "#1F1D44",
+    "secondary": "#1F1D4499",
+    "accent": "#4B45B8",
+    "code": "#4B45B81F",
+    "mark": "#D8D3FFB3"
+  }
+}

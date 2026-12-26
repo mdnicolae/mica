@@ -1,0 +1,24 @@
+{
+  "name": "Light Speed",
+  "group": "Digital",
+  "order": 112,
+  "font": "mono",
+  "size": 15,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#0A0824"
+    ],
+    "image": "light-speed.jpg"
+  },
+  "dark": {
+    "background": "#0A0824",
+    "text": "#ECECFF",
+    "secondary": "#ECECFF99",
+    "accent": "#9C95FF",
+    "code": "#9C95FF1F",
+    "mark": "#9C95FF4D"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Glass",
+  "order": 30,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 720,
+  "glass": 0.3,
+  "light": {
+    "background": "#FFFFFF",
+    "text": "#1C1C1E",
+    "secondary": "#1C1C1E8C",
+    "accent": "system",
+    "code": "#00000012",
+    "mark": "#FFD60A66"
+  },
+  "dark": {
+    "background": "#111113",
+    "text": "#F2F2F4",
+    "secondary": "#F2F2F48C",
+    "accent": "system",
+    "code": "#FFFFFF18",
+    "mark": "#FFD60A4D"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Aurora",
+  "order": 15,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#07140F"
+    ],
+    "image": "aurora.jpg"
+  },
+  "dark": {
+    "background": "#07140F",
+    "text": "#E6F5EC",
+    "secondary": "#E6F5EC99",
+    "accent": "#4FE0A0",
+    "code": "#4FE0A01F",
+    "mark": "#4FE0A052"
+  }
+}

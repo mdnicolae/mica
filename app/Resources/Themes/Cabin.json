@@ -1,0 +1,24 @@
+{
+  "name": "Cabin",
+  "group": "Digital",
+  "order": 116,
+  "font": "rounded",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FBF8FC"
+    ],
+    "image": "cabin.jpg"
+  },
+  "light": {
+    "background": "#FBF8FC",
+    "text": "#2F2838",
+    "secondary": "#2F283899",
+    "accent": "#B4462F",
+    "code": "#B4462F1F",
+    "mark": "#F6D5C0B3"
+  }
+}

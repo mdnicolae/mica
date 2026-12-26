@@ -1,0 +1,24 @@
+{
+  "name": "Silk",
+  "order": 133,
+  "font": "system",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#0B0910"
+    ],
+    "image": "silk.jpg"
+  },
+  "dark": {
+    "background": "#0B0910",
+    "text": "#EFEAF6",
+    "secondary": "#EFEAF699",
+    "accent": "#EE8FB8",
+    "code": "#EE8FB81F",
+    "mark": "#EE8FB84D"
+  },
+  "group": "Digital"
+}

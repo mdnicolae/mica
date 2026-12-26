@@ -1,0 +1,23 @@
+{
+  "name": "Rose Sky",
+  "order": 24,
+  "font": "serif",
+  "size": 16,
+  "lineHeight": 1.55,
+  "width": 700,
+  "glass": 0.72,
+  "backdrop": {
+    "colors": [
+      "#FFF4F6"
+    ],
+    "image": "rose-sky.jpg"
+  },
+  "light": {
+    "background": "#FFF4F6",
+    "text": "#3A1D33",
+    "secondary": "#3A1D3399",
+    "accent": "#B8487F",
+    "code": "#B8487F1F",
+    "mark": "#FFC9DCB3"
+  }
+}
