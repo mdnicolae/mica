@@ -390,14 +390,14 @@ final class MicaTextView: NSTextView {
     override func mouseDown(with e: NSEvent) {
         closeSlash()
         endCell(commit: true)
+        let p = convert(e.locationInWindow, from: nil)
+        if let l = task(p) { return check(l) } // also a quick second click: it takes the first one back
         guard let ed = editor, live, !ed.doc.lines.isEmpty, e.clickCount == 1, !e.modifierFlags.contains(.shift) else {
             editor?.touched = true
             return super.mouseDown(with: e)
         }
-        let p = convert(e.locationInWindow, from: nil)
         if let (l, d, r) = hit(p) {
             let o = textContainerOrigin
-            if l.marker >= 3, p.x < o.x + d.x - 1, p.x > o.x + d.x - 34, p.y < r.minY + d.top + d.lineHeight { return check(l) }
             if let row = d.row, let c = row.table.column(at: p.x - o.x - d.x), c < row.cells.count { return beginCell(l, row, c, r, d) }
             if d.label != nil, !d.raw, p.x > r.maxX - 100, p.y < r.minY + 28 { return copyCode(l, d) }
             if d.fixed != nil, d.picture != nil || d.note != nil {
@@ -421,6 +421,21 @@ final class MicaTextView: NSTextView {
         Int(l.start) < ns.length ? textStorage?.attribute(.mLine, at: Int(l.start), effectiveRange: nil) as? Deco : nil
     }
 
+    /// The task whose circle is under a point. Left of the text the layout may answer with a line next to it, because `- [ ]` is hidden:
+    /// so the lines around are measured by their first visible character.
+    private func task(_ p: NSPoint) -> MicaLine? {
+        guard let ed = editor, live, isEditable, let lm = layoutManager, let tc = textContainer, ns.length > 0 else { return nil }
+        let o = textContainerOrigin
+        let i = ed.doc.line(at: lm.characterIndexForGlyph(at: lm.glyphIndex(for: NSPoint(x: max(0, p.x - o.x), y: p.y - o.y), in: tc)))
+        for l in ed.doc.lines[max(0, i - 2)...min(ed.doc.lines.count - 1, i + 2)] where l.marker >= 3 {
+            guard let d = deco(l), p.x < o.x + d.x - 1, p.x > o.x + d.x - 34 else { continue }
+            let f = l.content < ns.length ? lm.lineFragmentRect(forGlyphAt: lm.glyphIndexForCharacter(at: l.content), effectiveRange: nil) : lm.extraLineFragmentRect
+            let y = p.y - o.y - f.minY
+            if y >= 0, y < (d.lineHeight > 0 ? d.top + d.lineHeight : f.height) { return l }
+        }
+        return nil
+    }
+
     /// Source line under a point, with its frame in view coordinates.
     private func hit(_ p: NSPoint) -> (MicaLine, Deco, NSRect)? {
         guard let ed = editor, let lm = layoutManager, let tc = textContainer, ns.length > 0 else { return nil }
@@ -437,10 +452,9 @@ final class MicaTextView: NSTextView {
 
     override func mouseMoved(with e: NSEvent) {
         super.mouseMoved(with: e)
-        guard live, let (l, d, r) = hit(convert(e.locationInWindow, from: nil)) else { return }
         let p = convert(e.locationInWindow, from: nil)
-        let box = l.marker >= 3 && p.x < textContainerOrigin.x + d.x - 1
-        if box || (d.label != nil && p.x > r.maxX - 100) { NSCursor.pointingHand.set() }
+        if task(p) != nil { return NSCursor.pointingHand.set() }
+        if live, let (_, d, r) = hit(p), d.label != nil, p.x > r.maxX - 100 { NSCursor.pointingHand.set() }
     }
 
     private func copyCode(_ l: MicaLine, _ d: Deco) {

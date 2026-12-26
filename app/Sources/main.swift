@@ -102,8 +102,6 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate, NSToolbarDel
         }
         NotificationCenter.default.addObserver(forName: NSColor.systemColorsDidChangeNotification, object: nil, queue: .main) { [weak self] _ in self?.applyTheme() }
         library.reload { self.mendTitles(); if let u = self.pendingOpen { self.open(u) } }
-        // Notes in the usual folder go to iCloud Drive by themselves, once.
-        if Config.shared.cloud == nil, Config.shared.roots == [Cloud.local.path], Cloud.hasDrive { moveHome(toCloud: true, asked: false) }
         window.makeKeyAndOrderFront(nil)
         NSApp.activate()
     }

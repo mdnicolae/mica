@@ -38,6 +38,30 @@ extension App {
             ok(self.library.mark(url("Work/Travel/Japan.md")).color == 0, "a moved folder keeps the colors inside")
             try! fm.moveItem(at: url("Work/Travel/Japan.md"), to: url("Japan trip.md"))
         }
+        steps.append { self.go(.note(url("Recipes/Espresso.md"))); self.pick(ThemeStore.shared.file("Peach Folds")) }
+        steps.append {
+            // A click on the circle of a task, sent to the window like a real one.
+            let v = self.editor.view, w = self.window!
+            func click(_ words: String, _ dx: CGFloat, _ dy: CGFloat, count: Int = 1) {
+                let at = (v.string as NSString).range(of: words), g = v.layoutManager!.glyphRange(forCharacterRange: at, actualCharacterRange: nil)
+                let r = v.layoutManager!.boundingRect(forGlyphRange: g, in: v.textContainer!).offsetBy(dx: v.textContainerOrigin.x, dy: v.textContainerOrigin.y)
+                let p = v.convert(NSPoint(x: r.minX - 15 + dx, y: r.midY + dy), to: nil)
+                for t in [NSEvent.EventType.leftMouseUp, .leftMouseDown] {
+                    let e = NSEvent.mouseEvent(with: t, location: p, modifierFlags: [], timestamp: ProcessInfo.processInfo.systemUptime, windowNumber: w.windowNumber, context: nil, eventNumber: 0, clickCount: count, pressure: 1)!
+                    if t == .leftMouseUp { NSApp.postEvent(e, atStart: false) } else { w.contentView!.hitTest(w.contentView!.superview!.convert(p, from: nil))?.mouseDown(with: e) }
+                }
+            }
+            func done(_ s: String) -> Bool { v.string.contains("- [x] " + s) }
+            for s in ["Clean the grinder", "Weigh every shot", "Try the beans from Ethiopia"] {
+                for (dx, dy) in [(0.0, 0.0), (-7, 0), (7, 0), (0, -8), (0, 8), (-7, 6), (5, -7)] {
+                    let was = done(s); click(s, dx, dy); ok(done(s) != was, "a click ticks \"\(s)\" at \(dx), \(dy)")
+                    if done(s) != was { click(s, 0, 0) }
+                }
+                v.setSelectedRange(NSRange(location: (v.string as NSString).range(of: s).location, length: 0))
+                let old = done(s); click(s, 0, 0); ok(done(s) != old, "also with the caret on that line: \(s)"); click(s, 0, 0)
+                let was = done(s); click(s, 0, 0); click(s, 0, 0, count: 2); ok(done(s) == was, "a quick second click takes it back: \(s)")
+            }
+        }
         steps.append {
             // Dragged through the menu bar to another screen, the window does not jump back.
             let w = self.window as! MainWindow, top = NSScreen.screens[0], was = w.held
@@ -344,6 +368,13 @@ extension App {
         // Two programs share the work: every second style is for the other one.
         let looks = steps.filter { $0.0.hasPrefix("style-") }.enumerated(), other = ProcessInfo.processInfo.environment["MICA_HALF"] != nil
         steps = (other ? [] : steps.filter { !$0.0.hasPrefix("style-") }) + looks.filter { ($0.offset % 2 == 1) == other }.map(\.element)
+        if let names = ProcessInfo.processInfo.environment["MICA_SHOW"] { // only the pictures of the README: the sample note in these styles
+            steps = names.split(separator: ",").map(String.init).flatMap { n in [("wait", {
+                self.window.setContentSize(NSSize(width: 1180, height: 940))
+                for n in self.sidebar.all() where n.isFolder { self.sidebar.outline.expandItem(n) }
+                self.go(.note(root("Recipes/Espresso.md"))); self.pick(ThemeStore.shared.file(n))
+            }), ("show-" + n, {})] }
+        }
         func next(_ i: Int) {
             guard i < steps.count else { exit(0) }
             steps[i].1()

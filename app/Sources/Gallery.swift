@@ -27,12 +27,13 @@ final class Preview {
         let mono = NSFont.monospacedSystemFont(ofSize: 10.5, weight: .regular)
         var rows = 0, pictures = 0
 
-        func inline(_ l: MicaLine, _ f: NSFont, _ c: NSColor) -> NSMutableAttributedString {
-            let a = NSMutableAttributedString(string: ns.substring(with: NSRange(location: l.content, length: max(0, l.end - l.content))),
+        func inline(_ l: MicaLine, _ f: NSFont, _ c: NSColor) -> NSMutableAttributedString { inline(NSRange(location: l.content, length: max(0, l.end - l.content)), f, c) }
+        func inline(_ q: NSRange, _ f: NSFont, _ c: NSColor) -> NSMutableAttributedString {
+            let a = NSMutableAttributedString(string: ns.substring(with: q),
                                               attributes: [.font: f, .foregroundColor: c])
             var cut: [NSRange] = []
-            for s in doc.spans where s.kind < 40 && s.kind != Inline.cell && Int(s.start) >= l.content && NSMaxRange(s.range) <= l.end {
-                let r = NSRange(location: Int(s.start) - l.content, length: Int(s.len))
+            for s in doc.spans where s.kind < 40 && s.kind != Inline.cell && Int(s.start) >= q.location && NSMaxRange(s.range) <= NSMaxRange(q) {
+                let r = NSRange(location: Int(s.start) - q.location, length: Int(s.len))
                 if s.kind == Inline.strong { a.addAttribute(.font, value: bold, range: r) }
                 if s.kind == Inline.code { a.addAttribute(.font, value: mono, range: r) }
                 if s.kind == Inline.link || s.kind == Inline.url { a.addAttribute(.foregroundColor, value: t.accent, range: r) }
@@ -86,8 +87,13 @@ final class Preview {
             case Kind.code:
                 add(NSAttributedString(string: ns.substring(with: NSRange(location: l.content, length: l.end - l.content)), attributes: [.font: mono, .foregroundColor: t.secondary]), before: 0)
             case Kind.row:
-                let cells = doc.spans.filter { $0.kind == Inline.cell && Int($0.start) >= Int(l.start) && Int($0.start) <= l.end }.map { ns.substring(with: $0.range) }
-                add(NSAttributedString(string: cells.joined(separator: "   "), attributes: [.font: l.flags & 1 != 0 ? bold : font, .foregroundColor: t.text]), before: 3)
+                let cells = doc.spans.filter { $0.kind == Inline.cell && Int($0.start) >= Int(l.start) && Int($0.start) <= l.end }
+                let f = l.flags & 1 != 0 ? bold : font, m = NSMutableAttributedString()
+                for (i, c) in cells.enumerated() {
+                    if i > 0 { m.append(NSAttributedString(string: "   ", attributes: [.font: f])) }
+                    m.append(inline(c.range, f, t.text))
+                }
+                add(m, before: 3)
             case Kind.image where pictures == 0:
                 guard let s = doc.spans.first(where: { $0.kind == Inline.image && Int($0.start) >= Int(l.start) }) else { break }
                 let src = doc.info(s.info, s.info_len)

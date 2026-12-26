@@ -81,10 +81,10 @@ for f in Format.all where f.title != "Image" && f.title != "Link" {
 // Cards
 do {
     let u = URL(filePath: NSTemporaryDirectory()).appending(path: "card-\(getpid()).md")
-    try! Data("# Trip\n\nHello **bold** and `code` [link](x)\n\n- [x] done\n- [ ] open\n1. one\n\n| a | b |\n|---|---|\n| 1 | 2 |\n".utf8).write(to: u)
+    try! Data("# Trip\n\nHello **bold** and `code` [link](x)\n\n- [x] done\n- [ ] open\n1. one\n\n| a | b |\n|---|---|\n| *1* | **2** `x` |\n".utf8).write(to: u)
     let p = Preview(FileEntry(depth: 0, isDir: false, mtime: 0, path: u.path), theme: theme, width: 200)
     check(p.title, "Trip", "card title")
-    check(p.body.string, "Hello bold and code link\n\u{FFFC}\tdone\n\u{FFFC}\topen\n1.\tone\na   b\n1   2", "card text")
+    check(p.body.string, "Hello bold and code link\n\u{FFFC}\tdone\n\u{FFFC}\topen\n1.\tone\na   b\n1   2 x", "card text")
     check(Disk.tick(SearchHit(path: u.path, line: 6, text: "open")), true, "tick from the task list")
     check(Disk.tick(SearchHit(path: u.path, line: 6, text: "open")), false, "tick only once")
     check(try! String(contentsOf: u, encoding: .utf8).contains("- [x] open"), true, "tick is in the file")
